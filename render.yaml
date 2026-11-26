@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: antonio-jr-v-nerida-developer-portfolio
+    runtime: docker
+    region: singapore
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /

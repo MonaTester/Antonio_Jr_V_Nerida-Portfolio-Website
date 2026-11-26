@@ -424,8 +424,8 @@ function App() {
                   <a className="button button-primary" href="#projects">Explore my projects <span>↘</span></a>
                   <a
                     className="button button-resume"
-                    href="/Antonio-Jr-V-Nerida-Resume.pdf"
-                    download="Antonio-Jr-V-Nerida-Resume.pdf"
+                    href="/Antonio-Jr-V-Nerida-Resume-Systems-Analyst-2026.pdf"
+                    download="Antonio-Jr-V-Nerida-Resume-Systems-Analyst-2026.pdf"
                   >
                     Download my resume <span aria-hidden="true">↓</span>
                   </a>
@@ -582,14 +582,17 @@ function App() {
             <div className="section-label"><span>01</span> ABOUT ME</div>
             <div className="about-content">
               <p className="eyebrow">GAME SYSTEMS · LUA SCRIPTING · ROBLOX</p>
-              <h2>I love the logic<br /><span>behind the game.</span></h2>
+              <h2>The logic<br /><span>behind the game.</span></h2>
               <p className="about-description">
-                I’m Antonio Jr. V. Nerida, a BSIT student at the Technological Institute of the Philippines, with over six years of experience in game development. My main focus is Roblox and Lua. I enjoy building the systems behind play—from combat, enemy AI, trading, and character classes to roguelike progression where permadeath gives every choice weight. I’m also interested in moderation and managing projects. In my free time, I enjoy creating visual effects, rendering animations, making graphic art, and working on 3D assets and maps. I’m currently learning more about web development and scripting, and I’m open to collaborating with other game developers.
+                I’m Antonio Jr. V. Nerida, a BSIT student at the Technological Institute of the Philippines, with over six years of experience in game development. My main focus is Roblox and Lua. I enjoy building the systems behind play, from combat, enemy AI, trading, and character classes to roguelike progression where permadeath gives every choice weight. I’m also interested in moderation and managing projects. In my free time, I enjoy creating visual effects, rendering animations, making graphic art, and working on 3D assets and maps. I’m currently learning more about web development and scripting, and I’m open to collaborating with other game developers.
               </p>
               <ul className="about-facts">
                 <li>Game Developer</li>
                 <li>Web Developer</li>
+                <li>Security Analyst</li>
                 <li>App Developer</li>
+                <li>System Analyst</li>
+                
               </ul>
             </div>
             <div className="about-side">
