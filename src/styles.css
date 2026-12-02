@@ -44,7 +44,7 @@ button { color: inherit; }
 .eyebrow, .section-label, .hero-meta, .project-topline, .art-index, .coming-soon, .site-footer > span, .site-footer > a:last-child { font: 10px var(--mono); letter-spacing: .1em; }
 .eyebrow { color: var(--green); }
 .availability-dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 12px #b6d2a070; }
-.hero h1, .about h2, .skills h2, .projects h2, .contact h2 { margin: 24px 0; font: 800 clamp(54px, 7vw, 88px)/.99 var(--display); letter-spacing: -.075em; }
+.hero h1, .about h2, .skills h2, .credentials h2, .projects h2, .contact h2 { margin: 24px 0; font: 800 clamp(54px, 7vw, 88px)/.99 var(--display); letter-spacing: -.075em; }
 .hero h1 span, .about h2 span, .skills h2 span, .projects h2 span, .contact h2 span { color: var(--green); }
 .hero-intro { max-width: 425px; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.85; }
 .hero-intro strong { color: var(--text); font-weight: 600; }
@@ -161,9 +161,9 @@ button { color: inherit; }
 .about { display: grid; grid-template-columns: 1fr 2fr .9fr; gap: 38px; padding: 112px 0 118px; }
 .section-label { padding-top: 6px; color: var(--muted); }
 .section-label span { color: var(--green); margin-right: 12px; }
-.about-content .eyebrow, .skills-content .eyebrow, .projects-heading .eyebrow, .contact-body .eyebrow { margin: 0; }
-.about h2, .skills h2, .projects h2, .contact h2 { font-size: clamp(38px, 4.6vw, 58px); letter-spacing: -.065em; line-height: 1.12; margin: 19px 0; }
-.about h2 span, .skills h2 span, .projects h2 span, .contact h2 span { color: #aab6a8; }
+.about-content .eyebrow, .skills-content .eyebrow, .credentials-content .eyebrow, .projects-heading .eyebrow, .contact-body .eyebrow { margin: 0; }
+.about h2, .skills h2, .credentials h2, .projects h2, .contact h2 { font-size: clamp(38px, 4.6vw, 58px); letter-spacing: -.065em; line-height: 1.12; margin: 19px 0; }
+.about h2 span, .skills h2 span, .credentials h2 span, .projects h2 span, .contact h2 span { color: #aab6a8; }
 .about-description { max-width: 545px; color: var(--muted); font-size: 14px; line-height: 1.9; }
 .about-facts { display: grid; grid-template-columns: repeat(3, max-content); gap: 12px 24px; margin: 29px 0 0; padding: 19px 0 0; border-top: 1px solid var(--line); list-style: none; }
 .about-facts li { display: flex; align-items: center; gap: 9px; font: 600 12px var(--display); }
@@ -183,6 +183,25 @@ button { color: inherit; }
 .tools-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 22px; color: #b6c0b6; font-size: 10px; }
 .tools-row > span { padding: 7px 10px; border: 1px solid var(--line); }
 .tools-row > span:first-child { padding-left: 0; border: 0; color: var(--green); font: 9px var(--mono); letter-spacing: .1em; }
+
+.credentials { display: grid; grid-template-columns: 1fr 2.9fr; gap: 38px; padding: 102px 0 110px; }
+.credentials-content { min-width: 0; }
+.credentials-intro { max-width: 610px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.credential-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.credential-card { min-width: 0; min-height: 220px; display: flex; flex-direction: column; align-items: flex-start; padding: 20px; border: 1px solid var(--line); background: #17211b; }
+.credential-meta { width: 100%; display: flex; justify-content: space-between; gap: 10px; color: #91a094; font: 8px var(--mono); letter-spacing: .04em; }
+.credential-meta time { flex: none; color: var(--green); }
+.credential-card h3 { margin: 24px 0 8px; font: 700 18px/1.35 var(--display); letter-spacing: -.03em; }
+.credential-issuer { margin: 0; color: #b6c0b6; font-size: 10px; line-height: 1.6; }
+.credential-description { margin: 12px 0 18px; color: var(--muted); font-size: 11px; line-height: 1.65; }
+.credential-card > a { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; color: var(--green); font: 9px var(--mono); }
+.credential-card > a:hover { color: #d3e6c6; }
+.seminar-details { margin-top: 12px; border: 1px solid var(--line); background: #17211b; }
+.seminar-details summary { padding: 14px 16px; color: var(--green); font: 9px var(--mono); cursor: pointer; }
+.seminar-details[open] summary { border-bottom: 1px solid var(--line); }
+.seminar-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; margin: 0; padding: 8px 18px 16px 34px; color: var(--muted); }
+.seminar-list li { padding: 8px 0; font-size: 10px; line-height: 1.5; }
+.seminar-list time { display: block; margin-bottom: 4px; color: var(--green); font: 8px var(--mono); }
 
 .projects { padding: 109px 0 118px; }
 .projects-heading { display: flex; justify-content: space-between; align-items: end; margin: 38px 0 34px; }
@@ -369,8 +388,8 @@ button { color: inherit; }
 @media (max-width: 560px) {
   .site-wrap { width: calc(100% - 36px); }
   .site-header { height: 70px; }
-  .site-header nav { gap: 15px; font-size: 11px; }
-  .site-header nav a:last-child, .header-cta { display: none; }
+  .site-header nav { gap: 10px; font-size: 10px; }
+  .site-header nav a:last-child, .site-header nav a[href="#projects"], .header-cta { display: none; }
   .wordmark { gap: 7px; }
   .brand-logo { width: 29px; height: 36px; flex-basis: 29px; }
   .site-footer .brand-logo { width: 36px; height: 45px; flex-basis: 36px; }
@@ -389,12 +408,15 @@ button { color: inherit; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 18px; }
   .hero-meta { flex-direction: column; gap: 9px; }
   .about, .contact { grid-template-columns: 1fr; gap: 27px; padding: 76px 0; }
+  .credentials { grid-template-columns: 1fr; gap: 27px; padding: 76px 0; }
   .about-content, .contact-body { grid-column: 1; }
-  .about h2, .skills h2, .projects h2, .contact h2 { font-size: 42px; }
+  .about h2, .skills h2, .credentials h2, .projects h2, .contact h2 { font-size: 42px; }
   .about-facts { grid-template-columns: 1fr; }
   .about-side { grid-column: 1; }
   .skills { grid-template-columns: 1fr; gap: 27px; padding: 76px 0; }
   .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .credential-grid, .seminar-list { grid-template-columns: 1fr; }
+  .credential-card { min-height: 200px; padding: 18px; }
   .projects { padding: 76px 0; }
   .projects-heading { align-items: flex-start; flex-direction: column; gap: 14px; margin-top: 28px; }
   .project-card { grid-template-columns: 1fr; }

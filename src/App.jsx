@@ -27,6 +27,65 @@ const PROGRESSION_CHOICES = {
   reward: { title: "Supply cache", description: "Recover up to 2 health before the next floor.", icon: "◆" },
   elite: { title: "Elite challenge", description: "Risk 1 health to claim +2 attack for the next floors.", icon: "★" },
 };
+const CERTIFICATES = [
+  {
+    title: "CCNA: Introduction to Networks",
+    category: "Course completion",
+    date: "05 Aug 2025",
+    issuer: "Cisco Networking Academy · T.I.P. Manila",
+    description: "Completed the student-level networking course.",
+    href: "/certificates/ccna-introduction-to-networks.pdf",
+    linkLabel: "View course certificate",
+  },
+  {
+    title: "Dean's Lister",
+    category: "Academic recognition",
+    date: "First semester · SY 2024–2025",
+    issuer: "Technological Institute of the Philippines",
+    description: "Recognized for meeting the Dean's Lister academic requirements.",
+    href: "/certificates/deans-lister-sy2024-2025.pdf",
+    linkLabel: "View recognition",
+  },
+  {
+    title: "Creating the Future: Generative AI",
+    category: "Seminar participation",
+    date: "29 Nov 2024",
+    issuer: "Technological Institute of the Philippines · Manila",
+    description: "Participated in a seminar on generative AI and its possibilities.",
+    href: "/certificates/generative-ai-seminar.png",
+    linkLabel: "View participation certificate",
+  },
+  {
+    title: "Zero Point: Blockchain Begins Here",
+    category: "Guest participation",
+    date: "11 Sep 2025",
+    issuer: "Junior Blockchain Education Consortium of the Philippines · T.I.P. Manila",
+    description: "Joined the Campus Mini App Challenge event as a guest participant.",
+    href: "/certificates/zero-point-blockchain.png",
+    linkLabel: "View participation certificate",
+  },
+  {
+    title: "CIT 503 Seminar Series",
+    category: "10 seminar certificates",
+    date: "Aug–Nov 2024",
+    issuer: "College of Information Technology Education · T.I.P. Manila",
+    description: "Seminars covering project management, data, RPA, QA, React, blockchain, UX, and AI.",
+    href: "/certificates/cit503-seminar-certificates.pdf",
+    linkLabel: "View the 10 certificates",
+  },
+];
+const CIT503_SEMINARS = [
+  { date: "30 Aug 2024", title: "Mastering Project Management: Strategies for Success" },
+  { date: "13 Sep 2024", title: "Unlocking Data Insights: Mastering Tableau and Power BI for Business Intelligence" },
+  { date: "20 Sep 2024", title: "The Rise of Robotics Process Automation: Current Trends Concepts" },
+  { date: "27 Sep 2024", title: "From Bugs to Brilliance: How QA Impacts the SDLC Journey" },
+  { date: "04 Oct 2024", title: "Getting Started with React: Building UIs with React Components" },
+  { date: "08 Nov 2024", title: "Blockchain Scalability: Current Challenges and Future Solutions" },
+  { date: "22 Nov 2024", title: "Techniques about Methodologies for Processing and Analyzing Large Data Sets" },
+  { date: "22 Nov 2024", title: "Walking in their Shoes: Unlocking Creativity Through Empathy-Driven Design" },
+  { date: "29 Nov 2024", title: "Creating the Future: Exploring the Power and Possibilities of Generative AI" },
+  { date: "29 Nov 2024", title: "Introduction to Machine Learning: What is and Its Applications and Challenges and Supervised and Unsupervised Learning" },
+];
 
 async function apiRequest(path, options = {}) {
   let response;
@@ -405,6 +464,7 @@ function App() {
           <nav aria-label="Main navigation">
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
+            <a href="#certificates">Certificates</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
           </nav>
@@ -626,8 +686,45 @@ function App() {
             </div>
           </section>
 
+          <section className="credentials section" id="certificates">
+            <div className="section-label"><span>03</span> CERTIFICATES & RECOGNITION</div>
+            <div className="credentials-content">
+              <p className="eyebrow">COURSES · ACADEMIC RECOGNITION · SEMINARS</p>
+              <h2>Learning, put<br /><span>into practice.</span></h2>
+              <p className="credentials-intro">
+                A selection of course completions, academic recognition, and seminar participation. Open each item to view its certificate.
+              </p>
+              <div className="credential-grid">
+                {CERTIFICATES.map((certificate) => (
+                  <article className="credential-card" key={certificate.title}>
+                    <div className="credential-meta">
+                      <span>{certificate.category}</span>
+                      <time>{certificate.date}</time>
+                    </div>
+                    <h3>{certificate.title}</h3>
+                    <p className="credential-issuer">{certificate.issuer}</p>
+                    <p className="credential-description">{certificate.description}</p>
+                    <a href={certificate.href} target="_blank" rel="noreferrer">
+                      {certificate.linkLabel} <span aria-hidden="true">↗</span>
+                    </a>
+                  </article>
+                ))}
+              </div>
+              <details className="seminar-details">
+                <summary>See the ten CIT 503 seminar topics</summary>
+                <ol className="seminar-list">
+                  {CIT503_SEMINARS.map((seminar) => (
+                    <li key={`${seminar.date}-${seminar.title}`}>
+                      <time>{seminar.date}</time><span>{seminar.title}</span>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+            </div>
+          </section>
+
           <section className="projects section" id="projects">
-            <div className="section-label"><span>03</span> SELECTED WORK</div>
+            <div className="section-label"><span>04</span> SELECTED WORK</div>
             <div className="projects-heading">
               <div><p className="eyebrow">A FEW THINGS I’VE MADE</p><h2>Projects <span>& experiments.</span></h2></div>
               <p>Small ideas, built with care.<br />More work coming soon.</p>
@@ -657,7 +754,7 @@ function App() {
           </section>
 
           <section className="contact section" id="contact">
-            <div className="section-label"><span>04</span> SAY HELLO</div>
+            <div className="section-label"><span>05</span> SAY HELLO</div>
             <div className="contact-body">
               <p className="eyebrow">OPEN TO GAME DEVELOPMENT COLLABORATIONS</p>
               <h2>Let’s build<br /><span>something fun.</span></h2>
