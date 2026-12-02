@@ -682,7 +682,25 @@ function App() {
                 <div className="skill-card"><span className="skill-mark">Re</span><span className="skill-name">React</span><span className="skill-use">UI development</span></div>
                 <div className="skill-card"><span className="skill-mark">Pb</span><span className="skill-name">Pebble</span><span className="skill-use">Custom game language</span></div>
               </div>
-              <div className="tools-row"><span>TOOLS</span><span>Visual Studio Code</span><span>PyCharm</span></div>
+              <div className="tools-row">
+                <span>TOOLS</span>
+                <span>Visual Studio Code</span>
+                <span>PyCharm</span>
+                <span>GitHub</span>
+                <span>Android Studio</span>
+                <span>Roblox Studio</span>
+                <span>IntelliJ IDEA</span>
+                <span>XAMPP</span>
+                <span>Firebase</span>
+                <span>MySQL</span>
+                <span>Oracle Database</span>
+                <span>Oracle VirtualBox</span>
+                <span>Docker</span>
+                <span>Postman</span>
+                <span>Nmap</span>
+                <span>Wireshark</span>
+                <span>Cisco Packet Tracer</span>
+              </div>
             </div>
           </section>
 
