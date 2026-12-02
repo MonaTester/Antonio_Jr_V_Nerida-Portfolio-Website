@@ -675,10 +675,14 @@ function App() {
                 <div className="skill-card"><span className="skill-mark">Ja</span><span className="skill-name">Java</span><span className="skill-use">Programming</span></div>
                 <div className="skill-card"><span className="skill-mark">C+</span><span className="skill-name">C++</span><span className="skill-use">Programming</span></div>
                 <div className="skill-card"><span className="skill-mark">C</span><span className="skill-name">C</span><span className="skill-use">Programming</span></div>
+                <div className="skill-card"><span className="skill-mark">C#</span><span className="skill-name">C#</span><span className="skill-use">Programming</span></div>
                 <div className="skill-card"><span className="skill-mark">JS</span><span className="skill-name">JavaScript</span><span className="skill-use">Web interactions</span></div>
+                <div className="skill-card"><span className="skill-mark">TS</span><span className="skill-name">TypeScript</span><span className="skill-use">Web development</span></div>
+                <div className="skill-card"><span className="skill-mark">PHP</span><span className="skill-name">PHP</span><span className="skill-use">Web development</span></div>
                 <div className="skill-card"><span className="skill-mark">H</span><span className="skill-name">HTML</span><span className="skill-use">Web structure</span></div>
                 <div className="skill-card"><span className="skill-mark">#</span><span className="skill-name">CSS</span><span className="skill-use">Web styling</span></div>
                 <div className="skill-card"><span className="skill-mark">Sw</span><span className="skill-name">Swift</span><span className="skill-use">Programming</span></div>
+                <div className="skill-card"><span className="skill-mark">BAT</span><span className="skill-name">Windows Batch</span><span className="skill-use">Scripting</span></div>
                 <div className="skill-card"><span className="skill-mark">Re</span><span className="skill-name">React</span><span className="skill-use">UI development</span></div>
                 <div className="skill-card"><span className="skill-mark">Pb</span><span className="skill-name">Pebble</span><span className="skill-use">Custom game language</span></div>
               </div>
@@ -696,6 +700,7 @@ function App() {
                 <span>Oracle Database</span>
                 <span>Oracle VirtualBox</span>
                 <span>Docker</span>
+                <span>Ultralytics YOLO</span>
                 <span>Postman</span>
                 <span>Nmap</span>
                 <span>Wireshark</span>
