@@ -750,7 +750,7 @@ function App() {
             <div className="section-label"><span>04</span> SELECTED WORK</div>
             <div className="projects-heading">
               <div><p className="eyebrow">A FEW THINGS I’VE MADE</p><h2>Projects <span>& experiments.</span></h2></div>
-              <p>Small ideas, built with care.<br />More work coming soon.</p>
+              <p>Personal builds and team collaborations<br />across games, security, Android, and AI.</p>
             </div>
             <article className="project-card">
               <div className="project-art" aria-hidden="true">
@@ -773,7 +773,57 @@ function App() {
                 <p className="project-note">The original game logic runs in Pebble, my event-driven language. This playable web version uses the same Pebble program.</p>
               </div>
             </article>
-            <div className="coming-soon"><span>MORE PROJECTS</span><span>In the works <i>✳</i></span></div>
+            <div className="project-grid">
+              <article className="project-detail">
+                <div className="project-topline"><span>PERSONAL PROJECT · FORKED REPOSITORY</span><span>PC SECURITY</span></div>
+                <h3>EnScryptor</h3>
+                <p>A learning PC security and maintenance prototype combining a PHP web interface with Windows Batch utilities. It is not a production antivirus.</p>
+                <div className="tags"><span>PHP</span><span>HTML/CSS</span><span>JavaScript</span><span>Windows Batch</span></div>
+                <div className="project-links">
+                  <a className="button button-primary" href="https://github.com/MonaTester/websiteenscryptor" target="_blank" rel="noreferrer">My fork <span>↗</span></a>
+                  <a className="button button-secondary" href="https://github.com/MonserrateConnor69/websiteenscryptor" target="_blank" rel="noreferrer">Original source <span>↗</span></a>
+                </div>
+              </article>
+              <article className="project-detail">
+                <div className="project-topline"><span>PERSONAL PROJECT</span><span>ANDROID · AI</span></div>
+                <h3>AgreeWise</h3>
+                <p>An Android assistant for understanding contracts and privacy terms. Its local risk scanner flags concerning text, with Gemini explanations for higher-risk clauses.</p>
+                <div className="tags"><span>Kotlin</span><span>Android</span><span>Gemini 2.5 Flash</span><span>Retrofit</span><span>Firebase</span></div>
+                <div className="project-links">
+                  <a className="button button-primary" href="https://github.com/MonaTester/AgreeWise" target="_blank" rel="noreferrer">View project <span>↗</span></a>
+                </div>
+              </article>
+              <article className="project-detail">
+                <div className="project-topline"><span>TEAM COLLABORATION</span><span>AI · WEB APP</span></div>
+                <h3>HAZORA Website</h3>
+                <p>A Django web app for uploading construction-site images, generating AI hazard and severity reports with safety precautions, and notifying engineers.</p>
+                <div className="tags"><span>Python</span><span>Django</span><span>Gemini 2.0 Flash</span><span>PostgreSQL</span><span>Tailwind CSS</span></div>
+                <div className="project-links">
+                  <a className="button button-primary" href="https://github.com/haruto-web/AI-Based-Hazard-Detection-System" target="_blank" rel="noreferrer">View project <span>↗</span></a>
+                </div>
+              </article>
+              <article className="project-detail">
+                <div className="project-topline"><span>TEAM COLLABORATION</span><span>ANDROID · HAZORA</span></div>
+                <h3>HAZORA Mobile</h3>
+                <p>Android workflows for hazard scanning, dashboards, incidents, and accounts. A companion camera app streams live MJPEG video and JPEG snapshots over Wi-Fi.</p>
+                <p className="project-note">Camera endpoints: <code>/stream</code>, <code>/capture</code>, and <code>/health</code>.</p>
+                <div className="tags"><span>Java</span><span>Android</span><span>Kotlin</span><span>CameraX</span><span>MJPEG</span><span>HTTP API</span></div>
+                <div className="project-links">
+                  <a className="button button-primary" href="https://github.com/lckdxx/HAZORA-Mobile" target="_blank" rel="noreferrer">Mobile app <span>↗</span></a>
+                  <a className="button button-secondary" href="https://github.com/haruto-web/Hazora-Mobile-Camera" target="_blank" rel="noreferrer">Camera companion <span>↗</span></a>
+                </div>
+              </article>
+              <article className="project-detail">
+                <div className="project-topline"><span>PERSONAL PROJECT</span><span>WEB · FIREBASE</span></div>
+                <h3>Harborlight Hotel Reservation</h3>
+                <p>A hotel website for room browsing and reservation requests, with staff tools for managing rooms and bookings, and admin controls for employee approvals and roles.</p>
+                <div className="tags"><span>HTML</span><span>CSS</span><span>JavaScript ES Modules</span><span>Firebase Auth</span><span>Cloud Firestore</span><span>IIS</span></div>
+                <p className="project-note">Guest search filters by capacity; staff verifies date availability before confirming.</p>
+                <div className="project-links">
+                  <a className="button button-primary" href="https://github.com/MonaTester/Harborlight" target="_blank" rel="noreferrer">View project <span>↗</span></a>
+                </div>
+              </article>
+            </div>
           </section>
 
           <section className="contact section" id="contact">
